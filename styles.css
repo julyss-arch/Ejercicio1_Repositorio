@@ -1,0 +1,15 @@
+header {
+    display: flex;
+    justify-content: center;
+}
+
+h2 {color:blueviolet
+        
+}
+h1 {
+    color: blue;
+}
+p{color: indianred;}
+body{
+    background-color: #f0f0f0;
+}
